@@ -1,0 +1,31 @@
+/* Finpath · CSS próprio.
+   O visual principal é feito com Tailwind nas classes do HTML.
+   Aqui ficam só ajustes que o Tailwind não cobre. */
+
+/* Foco visível para quem navega pelo teclado */
+@media (min-width: 1024px) {
+  html {
+    font-size: clamp(16px, min(1.25vw, 2.2222vh), 64px);
+  }
+}
+
+/* Foco visível para quem navega pelo teclado */
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #10B981;
+  outline-offset: 2px;
+}
+
+/* Evita rolagem horizontal em telas pequenas */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Respeita quem prefere menos animação */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
